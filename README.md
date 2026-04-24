@@ -48,14 +48,3 @@ vercel
 3. Build: `npm install`, Start: `npm start`
 4. Set `PORT` env var if needed (Render injects it automatically)
 
-## Project Structure
-
-```
-├── server.js          # Express server + identity config
-├── src/
-│   └── bfhl.js        # All processing logic (validation, graph, cycles, depth)
-├── public/
-│   └── index.html     # Frontend SPA
-├── vercel.json        # Vercel deployment config
-└── package.json
-```
